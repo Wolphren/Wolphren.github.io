@@ -2,18 +2,18 @@ project:
   type: website
 
 website:
-  title: "Your_Name - Data Science Portfolio"
+  title: "Wade Davenport - Data Science Portfolio"
   favicon: Images/favicon.png
   back-to-top-navigation: true
-  repo-url: https://github.com/username/username.github.io
+  repo-url: https://github.com/Wolphren/Wolphren.github.io/
   #repo-actions: [issue] #if you want to allow others to report issues on your site uncomment this line
 
   page-footer: 
     border: true
-    left: "Your_Name 2024©"
+    left: "Wade Davenport 2026©"
     right: 
       - icon: linkedin
-        href: Your_LinkedIn_URL
+        href: https://linkedin.com/in/wade-davenport-217706312/
 
   navbar:
     background: primary
@@ -22,7 +22,7 @@ website:
       - text: "Home"
         file: index.qmd
       - text: "My Resume"
-        file: resume.qmd
+        file: Wade Davenport Resume.pdf
       - text: "Data Cleansing"
         file: cleansing.qmd
       - text: "Data Exploration"
